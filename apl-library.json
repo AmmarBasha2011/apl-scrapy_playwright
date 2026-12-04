@@ -1,0 +1,20 @@
+{
+  "name": "scrapy_playwright",
+  "package": "scrapy-playwright",
+  "version": "1.0.0",
+  "title": "مكتبة scrapy_playwright — مكتبة scrapy_playwright للغة APL للغة APL",
+  "description": "مكتبة scrapy_playwright للغة APL. كلمات عربية للغة APL تلف حزمة scrapy_playwright.",
+  "entry": "scrapy_playwright_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scrapy-playwright"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scrapy_playwright"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scrapy_playwright"
+}
