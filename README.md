@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة scrapy_playwright للغة APL
 
 مكتبة scrapy_playwright للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `scrapy_playwright`.
